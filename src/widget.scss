@@ -18,6 +18,7 @@
 	--altcha-color-primary-content: oklch(100% 0.00011 271.152);
 	--altcha-color-success: oklch(55.748% 0.18968 142.511);
 	--altcha-color-success-content: oklch(100% 0.00011 271.152);
+	--altcha-checkbox-accent-color: auto;
 	--altcha-checkbox-border-color: light-dark(
 		oklch(66.494% 0.00233 15.434),
 		oklch(51.028% 0.00006 271.152)
@@ -504,6 +505,7 @@
 		width: var(--altcha-checkbox-size);
 
 		& input {
+			accent-color: var(--altcha-checkbox-accent-color);
 			height: var(--altcha-checkbox-size);
 			margin: 0;
 			width: var(--altcha-checkbox-size);
